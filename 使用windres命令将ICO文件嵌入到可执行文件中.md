@@ -15,8 +15,6 @@
 windres resources.rc -o resources.o
 ```
 这将生成一个名为resources.o的对象文件，其中包含ICO图标的资源。
-PNG转ico在线网站：[https://png2icojs.com/zh/](https://png2icojs.com/zh/)
-ico在线下载网址：[https://www.iconfinder.com/](https://www.iconfinder.com/)
 
 * 编译代码：使用g++编译你的C++代码，并将之前生成的对象文件链接到可执行文件中。运行以下命令：
 
@@ -28,3 +26,8 @@ g++ -o your_executable.exe your_code.cpp resources.o
 * 现在，重新启动程序，应该显示你指定的ICO图标。
 
 请注意，以上步骤是基于MinGW-W64编译器和Windows环境下的操作。在其他操作系统或编译器上，命令可能会有所不同，请查阅相应的文档或参考特定编译器的使用说明。
+
+
+PNG转ico在线网站：[https://png2icojs.com/zh/](https://png2icojs.com/zh/)
+
+ico在线下载网址：[https://www.iconfinder.com/](https://www.iconfinder.com/)
