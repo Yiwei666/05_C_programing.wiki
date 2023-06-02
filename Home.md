@@ -55,3 +55,48 @@ MSYS2和Anaconda在某种程度上可以说是类似的，因为它们都是用�
         Anaconda还提供了一个名为conda的软件包管理器，用于安装、更新和管理Python包及其依赖项。
 
 虽然MSYS2和Anaconda都具有软件包管理功能，但它们的主要应用领域和目标用户有所不同。MSYS2主要用于开发和构建类Unix软件，而Anaconda主要用于数据科学和机器学习领域。你可以根据你的具体需求选择适合的工具来创建合适的开发环境。
+
+### 常用的Pacman命令
+Pacman是MSYS2和Arch Linux等发行版中使用的软件包管理器。下面列出了一些常用的Pacman命令：
+
+更新软件包数据库：
+
+`pacman -Sy`
+
+完全升级系统（包括软件包和系统组件）：
+
+`pacman -Syu`
+
+搜索软件包：
+
+`pacman -Ss keyword`
+
+安装软件包：
+
+`pacman -S package_name`
+
+卸载软件包：
+
+`pacman -R package_name`
+
+显示已安装的软件包列表：
+
+`pacman -Q`
+
+检查软件包是否已安装：
+
+`pacman -Q package_name`
+
+更新已安装的软件包：
+
+`pacman -Syu`
+
+清理软件包缓存：
+
+`pacman -Sc`
+
+清理所有未安装的软件包：
+
+`pacman -Rns $(pacman -Qtdq)`
+
+以上只是一些常用的Pacman命令示例，Pacman还提供了更多的选项和功能。你可以通过运行 pacman --help 或查阅Pacman的官方文档来获取更详细的信息和使用指南。
