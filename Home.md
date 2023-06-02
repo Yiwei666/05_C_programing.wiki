@@ -1,4 +1,5 @@
 **### MSYS2介绍**
+
 MSYS2是一个用于Windows操作系统的软件包管理系统和开发环境，它旨在提供类似于在类Unix系统上使用的开发工具链和环境。MSYS2基于MinGW-w64（Minimalist GNU for Windows）项目，并提供了一种在Windows上构建和运行类Unix软件的方式。
 
 MSYS2提供了一个类似于Unix Shell的命令行界面（通过MSYS2 MinGW 64-bit或MSYS2 MinGW 32-bit），其中包含了一组常见的Unix工具和实用程序。它还提供了用于构建和编译软件的开发工具链，包括GNU编译器套件（GCC）、GNU工具（如Make、Autotools）、调试器（如GDB）等。
@@ -10,6 +11,7 @@ MSYS2也提供了一些特殊的构建脚本和工具，用于简化在Windows�
 总而言之，MSYS2为Windows开发者提供了一种在Windows上使用类Unix开发工具和环境的选择，使他们能够更轻松地开发、编译和构建各种软件项目。
 
 **### MSYS2的不同软件包或环境**
+
 这些是MSYS2的不同软件包或环境，它们提供了不同的开发工具链和环境，用于在Windows上进行软件开发和构建。下面是对每个软件包或环境的简要说明：
 
     MSYS2 CLANG64：
@@ -39,4 +41,5 @@ MSYS2也提供了一些特殊的构建脚本和工具，用于简化在Windows�
 这些不同的软件包或环境提供了各种不同的开发工具和编译器，以满足不同项目和需求的开发者。你可以根据你的项目需求选择合适的软件包或环境来进行开发和构建。
 
 **### MSYS2 官方安装教程**
+
 [https://www.msys2.org/](https://www.msys2.org/)
