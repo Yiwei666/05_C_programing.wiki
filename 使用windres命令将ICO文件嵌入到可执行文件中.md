@@ -2,6 +2,7 @@
 在MinGW-W64编译器中，可以使用windres命令将ICO文件嵌入到可执行文件中。下面是使用windres的具体步骤：
 
 * 准备ICO文件：首先，确保你有一个ICO格式的图标文件，该文件将用作程序的图标。确保ICO文件的大小为16x16像素或32x32像素，并记下ICO文件的路径。
+
 PNG转ico在线网站：[https://png2icojs.com/zh/](https://png2icojs.com/zh/)
 ico在线下载网址：[https://www.iconfinder.com/](https://www.iconfinder.com/)
 
