@@ -3,9 +3,6 @@
 
 * 准备ICO文件：首先，确保你有一个ICO格式的图标文件，该文件将用作程序的图标。确保ICO文件的大小为16x16像素或32x32像素，并记下ICO文件的路径。
 
-PNG转ico在线网站：[https://png2icojs.com/zh/](https://png2icojs.com/zh/)
-ico在线下载网址：[https://www.iconfinder.com/](https://www.iconfinder.com/)
-
 * 创建资源文件：创建一个文本文件，例如resources.rc，用于定义资源，包括ICO图标。在文件中，添加以下内容：
 ```
 1 ICON "path/to/your_icon.ico"
@@ -18,6 +15,8 @@ ico在线下载网址：[https://www.iconfinder.com/](https://www.iconfinder.com
 windres resources.rc -o resources.o
 ```
 这将生成一个名为resources.o的对象文件，其中包含ICO图标的资源。
+PNG转ico在线网站：[https://png2icojs.com/zh/](https://png2icojs.com/zh/)
+ico在线下载网址：[https://www.iconfinder.com/](https://www.iconfinder.com/)
 
 * 编译代码：使用g++编译你的C++代码，并将之前生成的对象文件链接到可执行文件中。运行以下命令：
 
