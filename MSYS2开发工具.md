@@ -100,3 +100,20 @@ Pacman是MSYS2和Arch Linux等发行版中使用的软件包管理器。下面�
 `pacman -Rns $(pacman -Qtdq)`
 
 以上只是一些常用的Pacman命令示例，Pacman还提供了更多的选项和功能。你可以通过运行 pacman --help 或查阅Pacman的官方文档来获取更详细的信息和使用指南。
+
+### git bash和msys2有啥联系和区别
+Git Bash 和 MSYS2 都是在 Windows 操作系统上提供类 Unix 命令行环境的工具，但它们有一些联系和区别。
+
+联系：
+
+* 基于 MinGW-w64：Git Bash 和 MSYS2 都基于 MinGW-w64（Minimalist GNU for Windows），提供了类 Unix 的环境和工具链。
+* 终端界面：它们都提供了一个命令行终端界面，用户可以在其中执行命令和脚本。
+* Bash Shell：Git Bash 和 MSYS2 都使用 Bash（Bourne Again SHell）作为默认的命令行 Shell。
+
+区别：
+
+* 用途：Git Bash 的主要用途是提供 Git 版本控制系统的命令行工具，它专注于 Git 相关的任务，如克隆存储库、提交更改、查看历史等。而 MSYS2 则提供了一个完整的类 Unix 环境，允许您使用各种常用的 Unix 工具和命令，不仅仅限于 Git。
+* 软件包管理器：MSYS2 提供了一个强大的软件包管理器（pacman），允许您安装、更新和管理各种软件包。Git Bash 没有自己的软件包管理器。
+* 软件包支持：由于 MSYS2 提供了完整的类 Unix 环境，它支持更多的软件包和工具。您可以使用 pacman 安装其他软件包，如编译器、构建工具、文本编辑器等。相比之下，Git Bash 的软件包支持相对有限。
+
+总体而言，Git Bash 是一个专注于 Git 版本控制的命令行工具，而 MSYS2 是一个提供完整类 Unix 环境的工具，适用于更广泛的命令行操作和开发任务。您可以根据自己的需求选择适合您的工具。
