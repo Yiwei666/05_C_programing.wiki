@@ -130,7 +130,11 @@ pacman -Rns $(pacman -Qtdq)
 
 以上只是一些常用的Pacman命令示例，Pacman还提供了更多的选项和功能。你可以通过运行 pacman --help 或查阅Pacman的官方文档来获取更详细的信息和使用指南。
 
-### git bash和msys2有啥联系和区别
+
+### 6. git bash和msys2有啥联系和区别
+
+---
+
 Git Bash 和 MSYS2 都是在 Windows 操作系统上提供类 Unix 命令行环境的工具，但它们有一些联系和区别。
 
 联系：
