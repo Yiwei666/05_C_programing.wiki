@@ -1,6 +1,8 @@
 # 1. MSYS2
 
 ### 1. MSYS2介绍
+---
+
 MSYS2是一个用于Windows操作系统的软件包管理系统和开发环境，它旨在提供类似于在类Unix系统上使用的开发工具链和环境。MSYS2基于MinGW-w64（Minimalist GNU for Windows）项目，并提供了一种在Windows上构建和运行类Unix软件的方式。
 
 MSYS2提供了一个类似于Unix Shell的命令行界面（通过MSYS2 MinGW 64-bit或MSYS2 MinGW 32-bit），其中包含了一组常见的Unix工具和实用程序。它还提供了用于构建和编译软件的开发工具链，包括GNU编译器套件（GCC）、GNU工具（如Make、Autotools）、调试器（如GDB）等。
@@ -12,6 +14,8 @@ MSYS2也提供了一些特殊的构建脚本和工具，用于简化在Windows�
 总而言之，MSYS2为Windows开发者提供了一种在Windows上使用类Unix开发工具和环境的选择，使他们能够更轻松地开发、编译和构建各种软件项目。
 
 ### 2. MSYS2的不同软件包或环境
+---
+
 这些是MSYS2的不同软件包或环境，它们提供了不同的开发工具链和环境，用于在Windows上进行软件开发和构建。下面是对每个软件包或环境的简要说明：
 
     MSYS2 CLANG64：
@@ -44,6 +48,8 @@ MSYS2也提供了一些特殊的构建脚本和工具，用于简化在Windows�
 [https://www.msys2.org/](https://www.msys2.org/)
 
 ### 4. MSYS2和Anaconda对比
+---
+
 MSYS2和Anaconda在某种程度上可以说是类似的，因为它们都是用于创建开发环境和管理软件包的工具。然而，它们的设计目的和重点有所不同。
 
     MSYS2：
@@ -59,6 +65,8 @@ MSYS2和Anaconda在某种程度上可以说是类似的，因为它们都是用�
 虽然MSYS2和Anaconda都具有软件包管理功能，但它们的主要应用领域和目标用户有所不同。MSYS2主要用于开发和构建类Unix软件，而Anaconda主要用于数据科学和机器学习领域。你可以根据你的具体需求选择适合的工具来创建合适的开发环境。
 
 ### 5. 常用的Pacman命令
+---
+
 Pacman是MSYS2和Arch Linux等发行版中使用的软件包管理器。下面列出了一些常用的Pacman命令：
 
 更新软件包数据库：
@@ -121,6 +129,8 @@ Git Bash 和 MSYS2 都是在 Windows 操作系统上提供类 Unix 命令行环�
 总体而言，Git Bash 是一个专注于 Git 版本控制的命令行工具，而 MSYS2 是一个提供完整类 Unix 环境的工具，适用于更广泛的命令行操作和开发任务。您可以根据自己的需求选择适合您的工具。
 
 # 2. Git Bash
+---
+
 Git Bash 是由 Git for Windows 项目开发的。Git for Windows 项目是为了在 Windows 操作系统上提供 Git 版本控制系统的完整功能而创建的。它包含了一个命令行终端环境，即 Git Bash，以及其他与 Git 相关的工具和库。
 
 Git for Windows 项目最初由 msysGit 团队创建，旨在提供一个在 Windows 上原生运行的 Git 版本。它使用了 MSYS2 开发环境，这是一个提供类 Unix 命令行环境的软件发行版。Git for Windows 利用了 MSYS2 的功能，并将其与 Git 相集成，以在 Windows 上提供类 Unix 的命令行体验。
