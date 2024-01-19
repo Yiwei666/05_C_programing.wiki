@@ -18,29 +18,29 @@ MSYS2也提供了一些特殊的构建脚本和工具，用于简化在Windows�
 
 这些是MSYS2的不同软件包或环境，它们提供了不同的开发工具链和环境，用于在Windows上进行软件开发和构建。下面是对每个软件包或环境的简要说明：
 
-    MSYS2 CLANG64：
-        这是基于LLVM的Clang编译器的64位版本。
-        它提供了C和C++的编译器，并支持在Windows上构建和运行64位应用程序。
+- MSYS2 CLANG64：
+  - 这是基于LLVM的Clang编译器的64位版本。
+  - 它提供了C和C++的编译器，并支持在Windows上构建和运行64位应用程序。
 
-    MSYS2 CLANGARM64：
-        这是基于LLVM的Clang编译器的ARM64架构版本。
-        它用于在Windows上构建和运行ARM64架构的应用程序。
+- MSYS2 CLANGARM64：
+  - 这是基于LLVM的Clang编译器的ARM64架构版本。
+  - 它用于在Windows上构建和运行ARM64架构的应用程序。
 
-    MSYS2 MINGW32：
-        这是MinGW-w64项目的32位版本。
-        它提供了用于在Windows上构建和运行32位应用程序的开发工具链，包括GCC编译器、Make、Autotools等。
+- MSYS2 MINGW32：
+  - 这是MinGW-w64项目的32位版本。
+  - 它提供了用于在Windows上构建和运行32位应用程序的开发工具链，包括GCC编译器、Make、Autotools等。
 
-    MSYS2 MINGW64：
-        这是MinGW-w64项目的64位版本。
-        它提供了用于在Windows上构建和运行64位应用程序的开发工具链，包括GCC编译器、Make、Autotools等。
+- MSYS2 MINGW64：
+  - 这是MinGW-w64项目的64位版本。
+  - 它提供了用于在Windows上构建和运行64位应用程序的开发工具链，包括GCC编译器、Make、Autotools等。
 
-    MSYS2 MSYS：
-        这是一个类Unix Shell环境，基于MinGW-w64和Cygwin。
-        它提供了一组类Unix工具和实用程序，用于在Windows上进行命令行开发和脚本编写。
+- MSYS2 MSYS：
+  - 这是一个类Unix Shell环境，基于MinGW-w64和Cygwin。
+  - 它提供了一组类Unix工具和实用程序，用于在Windows上进行命令行开发和脚本编写。
 
-    MSYS2 UCRT64：
-        这是使用Windows UCRT（Universal C Runtime）的64位版本。
-        它提供了与Windows UCRT兼容的开发工具链，用于在Windows上构建和运行64位应用程序。
+- MSYS2 UCRT64：
+  - 这是使用Windows UCRT（Universal C Runtime）的64位版本。
+  - 它提供了与Windows UCRT兼容的开发工具链，用于在Windows上构建和运行64位应用程序。
 
 这些不同的软件包或环境提供了各种不同的开发工具和编译器，以满足不同项目和需求的开发者。你可以根据你的项目需求选择合适的软件包或环境来进行开发和构建。
 
