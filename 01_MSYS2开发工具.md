@@ -71,43 +71,62 @@ Pacman是MSYS2和Arch Linux等发行版中使用的软件包管理器。下面�
 
 更新软件包数据库：
 
-`pacman -Sy`
-
+```
+pacman -Sy
+```
 完全升级系统（包括软件包和系统组件）：
 
-`pacman -Syu`
+```
+pacman -Syu
+```
 
 搜索软件包：
 
-`pacman -Ss keyword`
+```
+pacman -Ss keyword
+```
 
 安装软件包：
 
-`pacman -S package_name`
+```
+pacman -S package_name
+```
 
 卸载软件包：
 
-`pacman -R package_name`
+```
+pacman -R package_name
+```
 
 显示已安装的软件包列表：
 
-`pacman -Q`
+```
+pacman -Q
+```
 
 检查软件包是否已安装：
 
-`pacman -Q package_name`
+```
+pacman -Q package_name
+```
 
 更新已安装的软件包：
 
-`pacman -Syu`
+```
+pacman -Syu
+```
 
 清理软件包缓存：
 
-`pacman -Sc`
+```
+pacman -Sc
+```
 
 清理所有未安装的软件包：
 
-`pacman -Rns $(pacman -Qtdq)`
+```
+pacman -Rns $(pacman -Qtdq)
+```
 
 以上只是一些常用的Pacman命令示例，Pacman还提供了更多的选项和功能。你可以通过运行 pacman --help 或查阅Pacman的官方文档来获取更详细的信息和使用指南。
 
