@@ -148,6 +148,9 @@ Git Bash 和 MSYS2 都是在 Windows 操作系统上提供类 Unix 命令行环�
 总体而言，Git Bash 是一个专注于 Git 版本控制的命令行工具，而 MSYS2 是一个提供完整类 Unix 环境的工具，适用于更广泛的命令行操作和开发任务。您可以根据自己的需求选择适合您的工具。
 
 # 2. Git Bash
+
+### 1. git bash 介绍
+
 ---
 
 Git Bash 是由 Git for Windows 项目开发的。Git for Windows 项目是为了在 Windows 操作系统上提供 Git 版本控制系统的完整功能而创建的。它包含了一个命令行终端环境，即 Git Bash，以及其他与 Git 相关的工具和库。
